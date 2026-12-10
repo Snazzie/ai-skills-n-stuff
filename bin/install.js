@@ -16,4 +16,17 @@ function run(args) {
 
 run(['plugin', 'marketplace', 'add', 'Snazzie/ai-skills-n-stuff']);
 run(['plugin', 'install', 'snazzies-omp-backup@snazzies-ai-skills-n-stuff']);
+const thirdParty = require('../third-party-skills.json');
+for (const { source, skills } of thirdParty) {
+  const result = spawnSync(
+    'npx',
+    ['--yes', 'skills', 'add', source, '--skill', ...skills, '--global', '--yes'],
+    { stdio: 'inherit' },
+  );
+  if (result.error || result.status !== 0) {
+    console.error(`Failed to install third-party skills from ${source}.`);
+    process.exit(result.status || 1);
+  }
+}
+
 console.log('Restart or reload OMP if needed to discover the skills.');

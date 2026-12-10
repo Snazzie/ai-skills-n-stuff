@@ -40,6 +40,10 @@ omp plugin install snazzies-omp-backup@snazzies-ai-skills-n-stuff
 
 Restart or reload OMP if needed to discover the skills. Installation defaults to user scope. Use `--scope project` when installing for a single project.
 
+### Third-party skills
+
+The installer also installs skills from upstream repos listed in `third-party-skills.json` (currently all of `JuliusBrussee/caveman` and `grill-me` from `mattpocock/skills`) with `npx skills add`. Their files are not copied into this repo; each keeps its own upstream license. Edit the manifest to add or remove sources.
+
 ### Backup and security
 
 Local archives are stored under `~/.omp/backups/`. They contain `~/.omp/agent/rules` and `~/.omp/agent/skills`; symbolic links are stored as links, not copies of external targets. Backups can contain sensitive information.
