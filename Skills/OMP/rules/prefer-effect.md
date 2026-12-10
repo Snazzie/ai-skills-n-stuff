@@ -1,10 +1,10 @@
 ---
-description: Prefer Effect for async, error handling, and resources when the project has effect installed.
+description: In JavaScript/TypeScript projects with effect installed, prefer Effect for async, error handling, and resources.
 alwaysApply: true
 ---
 # Prefer Effect
 
-When the active project has `effect` installed (listed in any workspace `package.json` dependencies), prefer it for new and touched code that does async work, I/O, error handling, retries, timeouts, resource cleanup, or concurrency.
+Applies only to JavaScript and TypeScript code in a project that has `effect` installed (listed in any workspace `package.json` dependencies). Ignore it for other languages and for JS/TS projects without `effect`. In those, prefer Effect for new and touched code that does async work, I/O, error handling, retries, timeouts, resource cleanup, or concurrency.
 
 - Model failures as typed Effect errors; use `Effect.tryPromise`, `Effect.timeout*`, `Effect.retry`, `Effect.acquireRelease`, and `Layer`/services for dependencies instead of ad-hoc `try/catch`, `Promise.race`, `setTimeout`, and manual retry loops.
 - Run Effects at the edge (`Effect.runPromise`, framework adapters); keep the core in Effect.
