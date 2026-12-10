@@ -1,0 +1,46 @@
+modelPresets:
+  grok:
+    modelRoles:
+      plan: xai-oauth/grok-4.7:medium
+      web: xai-oauth/grok-4.3:low
+      task: xai-oauth/grok-4.7:medium
+      commit: xai-oauth/grok-4.3:off
+      vision: xai-oauth/grok-4.3:low
+      slow: xai-oauth/grok-4.7:medium
+      memory: openai-codex/gpt-6-luna:medium
+      tiny: xai-oauth/grok-4.3:minimal
+      smol: xai-oauth/grok-4.3:low
+      advisor: xai-oauth/grok-4.7:low
+      judge: lm-studio/cloudflare_clef-flash@q4_k_s
+      default: xai-oauth/grok-4.7:medium
+    defaultThinkingLevel: high
+  gpt:
+    modelRoles:
+      plan: openai-codex/gpt-6.2-astra:medium
+      web: openai-codex/gpt-6-luna:low
+      task: openai-codex/gpt-6.1-terra:medium
+      commit: openai-codex/gpt-6-luna:off
+      vision: openai-codex/gpt-6-luna:low
+      slow: openai-codex/gpt-6.2-sol:medium
+      memory: openai-codex/gpt-6-luna:medium
+      tiny: openai-codex/gpt-6-luna:low
+      smol: openai-codex/gpt-6-luna:medium
+      advisor: openai-codex/gpt-6.2-sol:low
+      judge: cloudflare-ai-gateway/workers-ai/@cf/cloudflare/clef-flash
+      default: openai-codex/gpt-6.2-sol:medium
+    defaultThinkingLevel: medium
+  claude:
+    modelRoles:
+      plan: anthropic/claude-fable-5-2:low
+      web: openai-codex/gpt-6-luna:low
+      task: anthropic/claude-sonnet-5-5:medium
+      commit: anthropic/claude-haiku-5-5:off
+      vision: anthropic/claude-sonnet-5-5:low
+      slow: anthropic/claude-opus-5-5:medium
+      memory: openai-codex/gpt-6-luna:medium
+      smol: anthropic/claude-haiku-5-5:medium
+      advisor: anthropic/claude-opus-5-5:medium
+      judge: cloudflare-ai-gateway/workers-ai/@cf/cloudflare/clef-flash
+      default: anthropic/claude-opus-5-5:medium
+      tiny: anthropic/claude-haiku-5-5:medium
+    defaultThinkingLevel: medium
