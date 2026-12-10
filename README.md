@@ -10,6 +10,8 @@ The `snazzies-omp-backup` plugin provides:
 - `list-omp-backups`: List local backups and matching GitHub Gists.
 - `restore-omp`: Compare and restore a selected backup with confirmation and a safety backup.
 
+It also ships Snazzie's curated OMP rules (`Skills/OMP/rules/`): batch tool turns, task completion, orchestration, plan gates, worker economy, and more. Most are `alwaysApply`, so they load in every session once the plugin is installed.
+
 ### Install
 
 With Node.js 18 or later and OMP installed, run:
