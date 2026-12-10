@@ -40,9 +40,9 @@ omp plugin install snazzies-omp-backup@snazzies-ai-skills-n-stuff
 
 Restart or reload OMP if needed to discover the skills. Installation defaults to user scope. Use `--scope project` when installing for a single project.
 
-### Third-party skills
+### Third-party plugins
 
-The installer also installs skills from upstream repos listed in `third-party-skills.json` (currently all of `JuliusBrussee/caveman` and `grill-me` from `mattpocock/skills`) with `npx skills add`. Their files are not copied into this repo; each keeps its own upstream license. Edit the manifest to add or remove sources.
+The marketplace also lists upstream plugins by GitHub source, so nothing is copied here and each keeps its own license: `caveman` (`JuliusBrussee/caveman`) and `mattpocock-skills` (`mattpocock/skills`, includes `grill-me`). The installer installs them too; install individually with `omp plugin install <name>@snazzies-ai-skills-n-stuff`. Upstream plugins can include hooks, so review them before use.
 
 ### Backup and security
 

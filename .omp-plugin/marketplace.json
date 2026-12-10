@@ -11,6 +11,22 @@
       "name": "snazzies-omp-backup",
       "description": "Back up, list, and restore OMP rules and skills, plus curated OMP rules and skills",
       "source": "./Skills/OMP"
+    },
+    {
+      "name": "caveman",
+      "description": "Caveman skills by JuliusBrussee",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    },
+    {
+      "name": "mattpocock-skills",
+      "description": "Matt Pocock's agent skills, including grill-me",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
     }
   ]
 }
