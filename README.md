@@ -9,6 +9,7 @@ The `snazzies-omp-backup` plugin provides:
 - `backup-omp`: Back up OMP rules and skills locally, with optional Gist upload.
 - `list-omp-backups`: List local backups and matching GitHub Gists.
 - `restore-omp`: Compare and restore a selected backup with confirmation and a safety backup.
+- `import-omp-presets`: Import the curated model presets (`grok`, `gpt`, `claude`) into `modelPresets` in your global config, with confirmation.
 
 It also ships the `ui-contract-server-plan`, `lesson-learned`, and `learned-lesson-curator` skills.
 

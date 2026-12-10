@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "snazzies-omp-backup",
-      "description": "Back up, list, and restore OMP rules and skills, plus curated OMP rules and skills",
+      "description": "Back up, list, and restore OMP rules and skills, plus curated OMP rules, skills, and model presets",
       "source": "./Skills/OMP"
     },
     {
